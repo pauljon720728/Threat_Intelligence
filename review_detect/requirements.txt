@@ -1,0 +1,9 @@
+tensorflow
+keras
+scikit-learn
+nltk
+pandas
+numpy
+matplotlib
+seaborn
+textblob

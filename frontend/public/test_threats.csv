@@ -1,0 +1,6 @@
+Description,Source
+"We discovered a critical zero-day ransomware breach attempting to exfiltrate database records. Immediate isolation required.","Security Operations Center"
+"Standard firewall rules updated successfully. No anomalies detected in the network logs over the past 24 hours.","Network Admin"
+"Several employees reported receiving phishing emails asking for their passwords. The emails contain malicious attachments.","Help Desk"
+"Routine system maintenance and patch deployment completed on all web servers.","DevOps Team"
+"Detected suspicious lateral movement from an unknown IP address bypassing the WAF.","Automated IDS"
